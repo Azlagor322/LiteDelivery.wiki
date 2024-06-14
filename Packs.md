@@ -8,6 +8,7 @@ Now we have a new file at `plugins\LiteDelivery\pack_configs\test.json`
 {
   "material": "HAY_BLOCK",
   "display_name": "§aTest Pack",
+  "level_required": 0,
   "description": [
     "§7A simple trade pack for test."
   ],
@@ -61,6 +62,7 @@ Now we have a new file at `plugins\LiteDelivery\pack_configs\test.json`
 ```
 `"material"` - Pack icon  
 `"display_name"` - Display name of pack  
+`"level_required"` - Required rank at which you can take delivery (See https://github.com/Azlagor322/LiteCore/wiki/Levels)
 `"description"` - Description of pack  
 `"attributes"`:
 1. `"pack_lifetime"` - Delivery time. After the time expires, delivery fails

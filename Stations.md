@@ -1,5 +1,7 @@
 # About
 Delivery station accepts and give deliveries. The station is bound to any existing Entity. To create an active station, go to any Entity and look at it, then enter the command `/ldelivery create <station_config_name> <station_custom_new_name>`  
+Create 2 entities and set them as delivery stations. After this, you will be able to accept the order at 1 station and deliver the order to another.  
+After creating an order, the plugin selects 1 random station from all that accept this pack
 # Create config
 Create a new file in `plugins\LiteDelivery\station_configs`  
 Let's call our file `test.json`  
