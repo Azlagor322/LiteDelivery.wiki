@@ -6,12 +6,15 @@ Let's call our file `test.json`
 Now we have a new file at `plugins\LiteDelivery\pack_configs\test.json`
 ```json
 {
-  "material": "HAY_BLOCK",
+  "icon": {
+    "amount": 1,
+    "material": "OAK_LOG",
+    "lore": [
+      "§7A simple trade pack for test."
+    ]
+  },
   "display_name": "§aTest Pack",
   "level_required": 0,
-  "description": [
-    "§7A simple trade pack for test."
-  ],
   "attributes": {
     "pack_lifetime": 1800,
     "potionEffects": [
@@ -60,10 +63,9 @@ Now we have a new file at `plugins\LiteDelivery\pack_configs\test.json`
   }
 }
 ```
-`"material"` - Pack icon  
+`"icon"` - Pack icon (LiteItem https://github.com/Azlagor322/LiteCore/wiki/Lite_items)
 `"display_name"` - Display name of pack  
 `"level_required"` - Required rank at which you can take delivery (See https://github.com/Azlagor322/LiteCore/wiki/Levels)
-`"description"` - Description of pack  
 `"attributes"`:
 1. `"pack_lifetime"` - Delivery time. After the time expires, delivery fails
 2. `"potionEffects"` - Effects that will be permanently applied to the player during delivery
